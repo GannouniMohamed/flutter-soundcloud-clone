@@ -1,17 +1,20 @@
-# Tunedrift
+<h1 align="center">Tunedrift</h1>
 
-A music streaming app built with Flutter, inspired by apps like SoundCloud.
-It plays real, full-length tracks from [Audius](https://audius.co), whose public
-API is free and needs no key.
+<p align="center">
+  A music streaming app built with Flutter. It plays real, full-length tracks
+  for free: discover what is trending, search, and keep your own library.
+</p>
 
-## Demo
+<p align="center">
+  <img src="docs/demo.gif" alt="Tunedrift demo: discover, play, search, playlists and library" width="320">
+</p>
 
-![Tunedrift demo](docs/demo.gif)
+<p align="center">
+  <a href="docs/demo.webm">Watch the walkthrough as a video</a> (no sound)
+</p>
 
-The same walkthrough as a video: [docs/demo.webm](docs/demo.webm) (no sound).
-It shows Discover with genre filters, playing a track, the full-screen player
-and queue, search, an artist page, a playlist, adding a track to a new
-playlist, and the library.
+Tunedrift is inspired by apps like SoundCloud. The music comes from
+[Audius](https://audius.co), whose public API is free and needs no key.
 
 ## Features
 
