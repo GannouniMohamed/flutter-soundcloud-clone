@@ -1,17 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:soundcloud/pages/SplashScrean.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
-void main() => runApp(MyApp());
+import 'app.dart';
+import 'data/audius_api.dart';
+import 'data/library_store.dart';
+import 'player/audio_engine.dart';
 
-class MyApp extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return MaterialApp(
-      title: 'SoundCloud',
-      theme: ThemeData(
-        primarySwatch: Colors.deepOrange,
-      ),
-      home: Splash()
-    );
-  }
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final prefs = await SharedPreferences.getInstance();
+
+  runApp(TunedriftApp(
+    api: AudiusApi(),
+    store: LibraryStore(prefs),
+    engine: JustAudioEngine(),
+  ));
 }
